@@ -28,15 +28,20 @@ npx expo start
 ## Stav
 
 🚧 Vo vývoji, zatiaľ klikateľný prototyp vo Figme.
-![](readme-pictures/notely-prototype%20(1).png)
-![](readme-pictures/notely-prototype%20(2).png)
-![](readme-pictures/notely-prototype%20(3).png)
-![](readme-pictures/notely-prototype%20(4).png)
-![](readme-pictures/notely-prototype%20(5).png)
-![](readme-pictures/notely-prototype%20(6).png)
-![](readme-pictures/notely-prototype%20(7).png)
-![](readme-pictures/notely-prototype%20(8).png)
-![](readme-pictures/notely-prototype%20(9).png)
+|   |   |   |
+|---|---|---|
+|![](readme-pictures/notely-prototype%20(1).png)|![](readme-pictures/notely-prototype%20(2).png)|![](readme-pictures/notely-prototype%20(3).png)|
+|![](readme-pictures/notely-prototype%20(4).png)|![](readme-pictures/notely-prototype%20(5).png)|![](readme-pictures/notely-prototype%20(6).png)|
+|![](readme-pictures/notely-prototype%20(7).png)|![](readme-pictures/notely-prototype%20(8).png)|![](readme-pictures/notely-prototype%20(9).png)|
+
+
+
+
+
+
+
+
+
 
 ## Autor
 
