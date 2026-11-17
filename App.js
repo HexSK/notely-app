@@ -4,6 +4,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import SignInScreen from './src/screens/SignInScreen.js';
 import SignUpScreen from './src/screens/SignUpScreen.js';
+import HomeScreen from './src/screens/HomeScreen.js';
 
 // export default function App() {
 //   return (
@@ -19,9 +20,10 @@ const Stack = createNativeStackNavigator();
 
 function RootStack(){
   return(
-    <Stack.Navigator>
+    <Stack.Navigator screenOptions={{ headerShown: false }}>
       <Stack.Screen name="SignUpScreen" component={SignUpScreen} />
       <Stack.Screen name="SignInScreen" component={SignInScreen} />
+      <Stack.Screen name="HomeScreen" component={HomeScreen} />
     </Stack.Navigator>
   );
 }

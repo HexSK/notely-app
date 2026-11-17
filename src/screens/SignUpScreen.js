@@ -1,7 +1,8 @@
 import { StyleSheet, Text, View, TextInput, Pressable } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { Link } from '@react-navigation/native';
 
-function SignUpScreen() {
+function SignUpScreen({ navigation }) {
   return (
     <View style={styles.container}>
       <View style={styles.iconContainer}>
@@ -43,13 +44,12 @@ function SignUpScreen() {
         />
       </View>
 
-      <Pressable style={styles.registerBtn} onPress={() => console.log("registrovat sa")}>
+      <Pressable style={styles.registerBtn} onPress={() => {console.log("registrovat sa"); navigation.replace('HomeScreen')}}>
         <Text style={styles.registerBtnText}>Registrovať sa</Text>
       </Pressable>
-
       <View style={styles.loginContainer}>
         <Text style={styles.loginText}>Už máš účet? </Text>
-        <Pressable onPress={() => console.log("prihlasit sa z signupu")}>
+        <Pressable onPress={() => {console.log("prihlasit sa z signupu"); navigation.replace('SignInScreen')}}>
           <Text style={styles.loginLinkText}>Prihlásiť sa</Text>
         </Pressable>
       </View>
