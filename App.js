@@ -20,8 +20,8 @@ const Stack = createNativeStackNavigator();
 function RootStack(){
   return(
     <Stack.Navigator>
-      <Stack.Screen name="SignInScreen" component={SignInScreen} />
       <Stack.Screen name="SignUpScreen" component={SignUpScreen} />
+      <Stack.Screen name="SignInScreen" component={SignInScreen} />
     </Stack.Navigator>
   );
 }

@@ -1,35 +1,131 @@
-import { StyleSheet, Text, View, TextInput, Pressable} from 'react-native';
+import { StyleSheet, Text, View, TextInput, Pressable } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 
-function SignInScreen(){
-  return(
+function SignInScreen() {
+  return (
     <View style={styles.container}>
-      <Text>Vitaj späť!</Text>
-      <Text>Pokračuj tam, kde si skončil.</Text>
-      <TextInput placeholder="student@email.sk" style={styles.formInput}/>
-      <TextInput placeholder="Aspoň 8 znakov" style={styles.formInput}/>
-      <Pressable style={styles.forgotPassword}><Text>Zabudol si heslo?</Text></Pressable>
-      <Pressable style={styles.loginBtn}><Text>Prihlásiť sa</Text></Pressable>
-      <Pressable style={styles.registerLink}><Text>Ešte nemáš účet?</Text><Text>Registrovať sa</Text></Pressable>
+      <View style={styles.iconContainer}>
+        <Ionicons name="person-outline" size={32} color="#3873ff" />
+      </View>
+
+      <Text style={styles.title}>Vitaj späť!</Text>
+      <Text style={styles.subtitle}>Pokračuj tam, kde si skončil.</Text>
+
+      <View style={styles.formContainer}>
+        <Text style={styles.label}>Email</Text>
+        <TextInput 
+          placeholder="student@email.sk" 
+          placeholderTextColor="#999"
+          style={styles.formInput} 
+        />
+
+        <Text style={styles.label}>Heslo</Text>
+        <TextInput 
+          placeholder="Aspoň 8 znakov" 
+          placeholderTextColor="#999"
+          secureTextEntry
+          style={styles.formInput} 
+        />
+
+        <Pressable style={styles.forgotPassword} onPress={() => console.log("zabudnute heslo")}>
+          <Text style={styles.forgotPasswordText}>Zabudol si heslo?</Text>
+        </Pressable>
+      </View>
+
+      <Pressable style={styles.loginBtn} onPress={() => console.log("prihlasenie")}>
+        <Text style={styles.loginBtnText}>Prihlásiť</Text>
+      </Pressable>
+
+      <View style={styles.registerContainer}>
+        <Text style={styles.registerText}>Ešte nemáš účet? </Text>
+        <Pressable onPress={() => console.log("registracia z signinscreenu")}>
+          <Text style={styles.registerLinkText}>Registrovať sa</Text>
+        </Pressable>
+      </View>
     </View>
   );
 }
 
 export const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        backgroundColor: '#fff',
-        alignItems: 'center',
-        justifyContent: 'center',
-    },
-    formInput: {
-        borderWidth: 1,
-        borderColor: "#1f1f1f",
-        borderRadius: 3,
-        margin: 10,
-    },
-    forgotPassword: {},
-    loginBtn: {},
-    registerLink: {}
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'flex-start',
+    justifyContent: 'center',
+    paddingHorizontal: 24,
+  },
+  iconContainer: {
+    backgroundColor: '#f0f4ff',
+    padding: 12,
+    borderRadius: 12,
+    marginBottom: 20,
+  },
+  title: {
+    fontSize: 26,
+    fontWeight: 'bold',
+    color: '#111',
+    marginBottom: 6,
+  },
+  subtitle: {
+    fontSize: 15,
+    color: '#666',
+    marginBottom: 30,
+  },
+  formContainer: {
+    width: '100%',
+    marginBottom: 20,
+  },
+  label: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#333',
+    marginBottom: 6,
+  },
+  formInput: {
+    borderWidth: 1,
+    borderColor: '#e1e4ed',
+    borderRadius: 8,
+    padding: 14,
+    fontSize: 15,
+    backgroundColor: '#fff',
+    marginBottom: 16,
+  },
+  forgotPassword: {
+    alignSelf: 'flex-end',
+    marginBottom: 10,
+  },
+  forgotPasswordText: {
+    color: '#3873ff',
+    fontWeight: '600',
+    fontSize: 14,
+  },
+  loginBtn: {
+    width: '100%',
+    backgroundColor: '#3873ff',
+    padding: 16,
+    borderRadius: 12,
+    alignItems: 'center',
+    marginBottom: 24,
+  },
+  loginBtnText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  registerContainer: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    width: '100%',
+  },
+  registerText: {
+    color: '#666',
+    fontSize: 14,
+  },
+  registerLinkText: {
+    color: '#3873ff',
+    fontWeight: '600',
+    fontSize: 14,
+  },
 });
 
 export default SignInScreen;
