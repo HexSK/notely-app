@@ -38,7 +38,7 @@ function BottomTab({ icon, label, selected }) {
   );
 }
 
-export function HomeScreen() {
+export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.app}>
@@ -431,6 +431,4 @@ const styles = StyleSheet.create({
   selectedTabText: {
     color: '#4F6BFF',
   },
-});export default function HomeScreen(){
-    return;
-}
+});
