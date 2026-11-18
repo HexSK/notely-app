@@ -1,7 +1,28 @@
-import { StyleSheet, Text, View, TextInput, Pressable } from 'react-native';
+import { StyleSheet, Text, View, TextInput, Pressable, ActivityIndicator } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { useState } from 'react';
+import { FIREBASE_AUTH } from '../utils/firebase';
+import { signInWithEmailAndPassword } from 'firebase/auth';
 
 function SignInScreen({ navigation }) {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [loading, setLoading] = useState(false);
+  const auth = FIREBASE_AUTH;
+
+  const signIn = async () => {
+    setLoading(true);
+    try {
+      const response = await signInWithEmailAndPassword(auth, email, password);
+      console.log(response);
+    } catch (error) {
+      console.log(error);
+    } finally {
+      setLoading(false);
+      navigation.navigate('MainTabs');
+    }
+  }
+
   return (
     <View style={styles.container}>
       <View style={styles.iconContainer}>
@@ -14,17 +35,21 @@ function SignInScreen({ navigation }) {
       <View style={styles.formContainer}>
         <Text style={styles.label}>Email</Text>
         <TextInput 
+          value={email}
           placeholder="student@email.sk" 
           placeholderTextColor="#999"
           style={styles.formInput} 
+          onChangeText={(text) => setEmail(text)}          
         />
 
         <Text style={styles.label}>Heslo</Text>
         <TextInput 
+          value={password}
           placeholder="Aspoň 8 znakov" 
           placeholderTextColor="#999"
-          secureTextEntry
-          style={styles.formInput} 
+          secureTextEntry={true}
+          style={styles.formInput}
+          onChangeText={(text) => setPassword(text)}
         />
 
         <Pressable style={styles.forgotPassword} onPress={() => {console.log("zabudnute heslo"); navigation.navigate('MainTabs')}}>
@@ -32,9 +57,11 @@ function SignInScreen({ navigation }) {
         </Pressable>
       </View>
 
-      <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); navigation.navigate('MainTabs')}}>
-        <Text style={styles.loginBtnText}>Prihlásiť</Text>
-      </Pressable>
+      { loading ? <ActivityIndicator size="large" color="#3873ff" /> : 
+        <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); signIn()}}>
+          <Text style={styles.loginBtnText}>Prihlásiť</Text>
+        </Pressable>
+      }
 
       <View style={styles.registerContainer}>
         <Text style={styles.registerText}>Ešte nemáš účet? </Text>

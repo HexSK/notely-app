@@ -1,4 +1,6 @@
 import { SafeAreaView, ScrollView, StyleSheet, Text, View, Pressable } from 'react-native';
+import Stat from '../components/Stat';
+
 
 const week = [
   { day: 'Po', height: 32 },
@@ -16,27 +18,6 @@ const badges = [
   { icon: '☆', label: '500 XP', color: '#4E6BFF', background: '#EEF1FF' },
   { icon: '♙', label: 'Premiant', color: '#9A59FF', background: '#F4EBFF' },
 ];
-
-function Stat({ icon, value, label, color }) {
-  return (
-    <View style={styles.stat}>
-      <Text style={[styles.statIcon, { color }]}>{icon}</Text>
-      <Text style={styles.statValue}>{value}</Text>
-      <Text style={styles.statLabel}>{label}</Text>
-    </View>
-  );
-}
-
-function BottomTab({ icon, label, selected }) {
-  return (
-    <View style={styles.tab}>
-      <View style={[styles.tabIconWrap, selected && styles.selectedTabIconWrap]}>
-        <Text style={[styles.tabIcon, selected && styles.selectedTabText]}>{icon}</Text>
-      </View>
-      <Text style={[styles.tabLabel, selected && styles.selectedTabText]}>{label}</Text>
-    </View>
-  );
-}
 
 export default function ProfileScreen({ navigation }) {
   return (
@@ -115,12 +96,6 @@ export default function ProfileScreen({ navigation }) {
             <Text style={styles.logoutText}>Odhlásiť</Text>
           </Pressable>
         </ScrollView>
-
-        {/* <View style={styles.bottomBar}>
-          <BottomTab icon="⌂" label="Kurzy" />
-          <BottomTab icon="⇧" label="Nahrať" />
-          <BottomTab icon="◎" label="Profil" selected />
-        </View> */}
       </View>
     </SafeAreaView>
   );
@@ -229,28 +204,6 @@ const styles = StyleSheet.create({
     borderColor: '#E1E5EF',
     paddingVertical: 11,
     marginBottom: 12,
-  },
-  stat: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  statIcon: {
-    fontSize: 19,
-    fontWeight: '800',
-    lineHeight: 23,
-  },
-  statValue: {
-    color: '#181B23',
-    fontSize: 14,
-    lineHeight: 18,
-    fontWeight: '700',
-    marginTop: 1,
-  },
-  statLabel: {
-    color: '#7A8298',
-    fontSize: 8,
-    marginTop: 2,
   },
   statDivider: {
     width: 1,
