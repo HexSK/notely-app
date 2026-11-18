@@ -45,7 +45,7 @@ function SignUpScreen({ navigation }) {
         />
       </View>
 
-      <Pressable style={styles.registerBtn} onPress={() => {console.log("registrovat sa"); navigation.navigate('HomeScreen')}}>
+      <Pressable style={styles.registerBtn} onPress={() => {console.log("registrovat sa"); navigation.navigate('MainTabs')}}>
         <Text style={styles.registerBtnText}>Registrovať sa</Text>
       </Pressable>
       <View style={styles.loginContainer}>

@@ -27,12 +27,12 @@ function SignInScreen({ navigation }) {
           style={styles.formInput} 
         />
 
-        <Pressable style={styles.forgotPassword} onPress={() => {console.log("zabudnute heslo"); navigation.navigate('HomeScreen')}}>
+        <Pressable style={styles.forgotPassword} onPress={() => {console.log("zabudnute heslo"); navigation.navigate('MainTabs')}}>
           <Text style={styles.forgotPasswordText}>Zabudol si heslo?</Text>
         </Pressable>
       </View>
 
-      <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); navigation.navigate('HomeScreen')}}>
+      <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); navigation.navigate('MainTabs')}}>
         <Text style={styles.loginBtnText}>Prihlásiť</Text>
       </Pressable>
 

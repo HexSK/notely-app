@@ -38,7 +38,7 @@ function BottomTab({ icon, label, selected }) {
   );
 }
 
-export default function HomeScreen({ navigation }) {
+export default function ProfileScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.app}>
@@ -116,11 +116,11 @@ export default function HomeScreen({ navigation }) {
           </Pressable>
         </ScrollView>
 
-        <View style={styles.bottomBar}>
+        {/* <View style={styles.bottomBar}>
           <BottomTab icon="⌂" label="Kurzy" />
           <BottomTab icon="⇧" label="Nahrať" />
           <BottomTab icon="◎" label="Profil" selected />
-        </View>
+        </View> */}
       </View>
     </SafeAreaView>
   );
