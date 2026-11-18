@@ -27,18 +27,18 @@ function SignInScreen({ navigation }) {
           style={styles.formInput} 
         />
 
-        <Pressable style={styles.forgotPassword} onPress={() => {console.log("zabudnute heslo"); navigation.replace('HomeScreen')}}>
+        <Pressable style={styles.forgotPassword} onPress={() => {console.log("zabudnute heslo"); navigation.navigate('HomeScreen')}}>
           <Text style={styles.forgotPasswordText}>Zabudol si heslo?</Text>
         </Pressable>
       </View>
 
-      <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); navigation.replace('HomeScreen')}}>
+      <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); navigation.navigate('HomeScreen')}}>
         <Text style={styles.loginBtnText}>Prihlásiť</Text>
       </Pressable>
 
       <View style={styles.registerContainer}>
         <Text style={styles.registerText}>Ešte nemáš účet? </Text>
-        <Pressable onPress={() => {console.log("registracia z signinscreenu"); navigation.replace('SignUpScreen')} }>
+        <Pressable onPress={() => {console.log("registracia z signinscreenu"); navigation.navigate('SignUpScreen')} }>
           <Text style={styles.registerLinkText}>Registrovať sa</Text>
         </Pressable>
       </View>

@@ -1,4 +1,4 @@
-import { SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView, ScrollView, StyleSheet, Text, View, Pressable } from 'react-native';
 
 const week = [
   { day: 'Po', height: 32 },
@@ -38,7 +38,7 @@ function BottomTab({ icon, label, selected }) {
   );
 }
 
-export default function HomeScreen() {
+export default function HomeScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.app}>
@@ -110,10 +110,10 @@ export default function HomeScreen() {
             ))}
           </View>
 
-          <View style={styles.logoutButton}>
+          <Pressable style={styles.logoutButton} onPress={() => navigation.navigate("WelcomeScreen")}>
             <Text style={styles.logoutIcon}>⇥</Text>
             <Text style={styles.logoutText}>Odhlásiť</Text>
-          </View>
+          </Pressable>
         </ScrollView>
 
         <View style={styles.bottomBar}>
