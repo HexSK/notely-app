@@ -1,6 +1,7 @@
 import { StyleSheet, Text, View, TextInput, Pressable } from 'react-native';
 import BackButton from '../components/BackButton';
 import { Ionicons } from '@expo/vector-icons';
+import { useState } from 'react';
 
 function SignUpScreen({ navigation }) {
   return (

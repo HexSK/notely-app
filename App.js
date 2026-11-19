@@ -8,13 +8,14 @@ import SignUpScreen from './src/screens/SignUpScreen';
 import ProfileScreen from './src/screens/ProfileScreen';
 import CoursesScreen from './src/screens/CoursesScreen';
 import { useEffect } from 'react';
+import { useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';
 import { FIREBASE_AUTH } from './src/utils/firebase';
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();
 
-function MainTabs() {
+function MainTabs({ navigator }) {
   return (
     <Tab.Navigator
       initialRouteName="Courses"
