@@ -2,8 +2,33 @@ import { StyleSheet, Text, View, TextInput, Pressable } from 'react-native';
 import BackButton from '../components/BackButton';
 import { Ionicons } from '@expo/vector-icons';
 import { useState } from 'react';
+import { signUpWithProfile } from "../services/userService";
 
 function SignUpScreen({ navigation }) {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [displayName, setDisplayName] = useState('');
+
+  async function signUp(email, password, confirmPassword, displayName){
+    var email_submit = email.trim();
+    if (password !== confirmPassword) {
+      alert('Hesla sa nerovnaju');
+    } else if (password.length <= 8) {
+      alert('Heslo musi byt dlhsie ako 8 znakov');
+    } else {
+      var password_submit = password;
+    }
+    var displayName_submit = displayName.trim();
+
+    try {
+      await signUpWithProfile(email_submit, password_submit, displayName_submit);
+      navigation.navigate('MainTabs');
+    } catch (err) {
+      console.error('Sign up error:', err.message);
+    }
+  }
+
   return (
     <View style={styles.container}>
       <BackButton navigation={navigation}/>
@@ -20,6 +45,8 @@ function SignUpScreen({ navigation }) {
           placeholder="Tvoje meno" 
           placeholderTextColor="#999"
           style={styles.formInput} 
+          value={displayName}
+          onChangeText={(text) => setDisplayName(text)}
         />
 
         <Text style={styles.label}>Email</Text>
@@ -27,6 +54,8 @@ function SignUpScreen({ navigation }) {
           placeholder="student@email.sk" 
           placeholderTextColor="#999"
           style={styles.formInput} 
+          value={email}
+          onChangeText={(text) => setEmail(text)}
         />
 
         <Text style={styles.label}>Heslo</Text>
@@ -35,6 +64,8 @@ function SignUpScreen({ navigation }) {
           placeholderTextColor="#999"
           secureTextEntry
           style={styles.formInput} 
+          value={password}
+          onChangeText={(text) => setPassword(text)}
         />
 
         <Text style={styles.label}>Potvrdenie hesla</Text>
@@ -43,6 +74,8 @@ function SignUpScreen({ navigation }) {
           placeholderTextColor="#999"
           secureTextEntry
           style={styles.formInput} 
+          value={confirmPassword}
+          onChangeText={(text) => setConfirmPassword(text)}
         />
       </View>
 
