@@ -19,7 +19,8 @@ export async function signUpWithProfile(email, password, confirmPassword, displa
         createdAt: serverTimestamp(),
         totalXP: 0,
         level: 0,
-        streak: 0
+        streak: 0,
+        weekXP: 0
     };
 
     await setDoc(doc(FIREBASE_DB, 'users', user.uid), profileData);

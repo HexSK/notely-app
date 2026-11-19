@@ -1,6 +1,19 @@
 import { SafeAreaView, ScrollView, StyleSheet, Text, View, Pressable } from 'react-native';
 import Stat from '../components/Stat';
+import {useEffect, useState} from 'react';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
+import {doc, getDoc} from 'firebase/firestore';
+import { FIREBASE_AUTH, FIREBASE_DB } from '../utils/firebase';
 
+function getInitials(nameOrEmail = '') {
+  const clean = nameOrEmail.trim();
+  if (!clean) return '??';
+  const parts = clean.split(/\s+/);
+  if (parts.length >= 2) {
+    return `${parts[0][0]}${parts[parts.length-1][0]}`.toUpperCase();
+  }
+  return clean.slice(0, 2).toUpperCase();
+}
 
 const week = [
   { day: 'Po', height: 32 },
@@ -20,6 +33,45 @@ const badges = [
 ];
 
 export default function ProfileScreen({ navigation }) {
+  const [profile, setProfile] = useState(null);
+  const [authEmail, setAuthEmail] = useState('');
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(FIREBASE_AUTH, async (user) => {
+      if (!user) {
+        setProfile(null);
+        setAuthEmail('');
+        return;
+      }
+      setAuthEmail(user.email || '');
+      try {
+        const snap = await getDoc(doc(FIREBASE_DB, 'users', user.uid));
+        setProfile(snap.exists() ? snap.data() : null);
+      } catch (e) {
+        console.error('Failed to load profile: ', e);
+      }
+    });
+
+    return unsub;
+  }, []);
+
+  const displayName = profile?.displayName || authEmail || 'Student';
+  const initials = getInitials(profile?.displayName || authEmail);
+  const streak = profile?.streak ?? 0;
+  const totalXp = profile?.totalXP ?? 0;
+  const level = profile?.level ?? 0;
+  const weekXp = profile?.weekXP ?? 0;
+  const createdAt = profile?.createdAt ?? 'dakedy urcite';
+
+  const handleLogout = async () => {
+    try {
+      await signOut(FIREBASE_AUTH);
+    } catch (e) {
+      console.error('Logout error: ', e);
+    }
+    navigation.navigate('WelcomeScreen');
+  }
+
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.app}>
@@ -40,16 +92,16 @@ export default function ProfileScreen({ navigation }) {
                 <Text style={styles.levelText}>12</Text>
               </View>
             </View>
-            <Text style={styles.name}>Martin Jurkovič</Text>
-            <Text style={styles.memberSince}>Študent od januára 2025</Text>
+            <Text style={styles.name}>{displayName}</Text>
+            <Text style={styles.memberSince}>Študent od {createdAt}</Text>
           </View>
 
           <View style={styles.statsCard}>
-            <Stat icon="🔥" value="7" label="Streak" color="#FFB800" />
+            <Stat icon="🔥" value={String(streak)} label="Streak" color="#FFB800" />
             <View style={styles.statDivider} />
-            <Stat icon="ϟ" value="1 240" label="Celkom XP" color="#4F6BFF" />
+            <Stat icon="ϟ" value={totalXp.toLocaleString('sk-SK')} label="Celkom XP" color="#4F6BFF" />
             <View style={styles.statDivider} />
-            <Stat icon="◆" value="12" label="Úroveň" color="#8752F5" />
+            <Stat icon="◆" value={String(level)} label="Úroveň" color="#8752F5" />
           </View>
 
           <View style={styles.weekCard}>
@@ -59,7 +111,7 @@ export default function ProfileScreen({ navigation }) {
                 <Text style={styles.growthText}>+18%</Text>
               </View>
             </View>
-            <Text style={styles.weekXp}>420 XP získaných</Text>
+            <Text style={styles.weekXp}>{weekXp} XP získaných</Text>
             <View style={styles.chart}>
               {week.map(({ day, height, active }) => (
                 <View key={day} style={styles.chartColumn}>
@@ -91,7 +143,7 @@ export default function ProfileScreen({ navigation }) {
             ))}
           </View>
 
-          <Pressable style={styles.logoutButton} onPress={() => navigation.navigate("WelcomeScreen")}>
+          <Pressable style={styles.logoutButton} onPress={handleLogout}>
             <Text style={styles.logoutIcon}>⇥</Text>
             <Text style={styles.logoutText}>Odhlásiť</Text>
           </Pressable>
