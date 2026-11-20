@@ -14,6 +14,7 @@ Duolingo pre poznámky. Nahraj PDF so školskými poznámkami a appka z nich aut
 ## Tech stack
 
 - React Native (Expo)
+- React Navigation
 - Figma (prototyp)
 
 ## Spustenie
