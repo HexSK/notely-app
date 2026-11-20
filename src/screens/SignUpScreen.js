@@ -14,8 +14,10 @@ function SignUpScreen({ navigation }) {
     var email_submit = email.trim();
     if (password !== confirmPassword) {
       alert('Hesla sa nerovnaju');
-    } else if (password.length <= 8) {
+      return;
+    } else if (password.length < 8) {
       alert('Heslo musi byt dlhsie ako 8 znakov');
+      return; 
     } else {
       var password_submit = password;
     }

@@ -1,8 +1,8 @@
-import { createUserWithEmailAndPassword } from "firebase/auth";
+import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
 import { doc, setDoc, getDoc, serverTimestamp } from "firebase/firestore";
 import { FIREBASE_AUTH, FIREBASE_DB } from "../utils/firebase";
 
-export async function signUpWithProfile(email, password, confirmPassword, displayName) {
+export async function signUpWithProfile(email, password, displayName) {
     const { user } = await createUserWithEmailAndPassword(
         FIREBASE_AUTH,
         email,

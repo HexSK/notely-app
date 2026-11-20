@@ -61,7 +61,8 @@ export default function ProfileScreen({ navigation }) {
   const totalXp = profile?.totalXP ?? 0;
   const level = profile?.level ?? 0;
   const weekXp = profile?.weekXP ?? 0;
-  const createdAt = profile?.createdAt ?? 'dakedy urcite';
+  const createdDate = profile?.createdAt?.toDate ? profile.createdAt.toDate() : null;
+  const formattedDate = createdDate ? createdDate.toLocaleDateString('sk-SK', { month: 'long', year: 'numeric' }) : 'dakedy urcite';
 
   const handleLogout = async () => {
     try {
@@ -87,13 +88,13 @@ export default function ProfileScreen({ navigation }) {
 
           <View style={styles.profile}>
             <View style={styles.avatar}>
-              <Text style={styles.avatarInitials}>MJ</Text>
+              <Text style={styles.avatarInitials}>{initials}</Text>
               <View style={styles.levelBadge}>
                 <Text style={styles.levelText}>12</Text>
               </View>
             </View>
             <Text style={styles.name}>{displayName}</Text>
-            <Text style={styles.memberSince}>Študent od {createdAt}</Text>
+            <Text style={styles.memberSince}>Študent od {formattedDate}</Text>
           </View>
 
           <View style={styles.statsCard}>
