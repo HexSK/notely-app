@@ -1,0 +1,20 @@
+[
+    {
+        "id_kurzu": 1,
+        "id_uzivatela": "OS353qcKFDUJtWvCPQI9HGYmugu1",
+        "nazov_kurzu": "Zaklady Biologie",
+        "ikona_kurzu": "https://placehold.co/64x64.png"
+    },
+    {
+        "id_kurzu": 2,
+        "id_uzivatela": "OS353qcKFDUJtWvCPQI9HGYmugu1",
+        "nazov_kurzu": "Dejiny Slovenska",
+        "ikona_kurzu": "https://placehold.co/64x64.png"
+    },
+    {
+        "id_kurzu": 3,
+        "id_uzivatela": "OS353qcKFDUJtWvCPQI9HGYmugu1",
+        "nazov_kurzu": "Mikroekonomia",
+        "ikona_kurzu": "https://placehold.co/64x64.png"
+    }
+]

@@ -64,7 +64,7 @@ export default function ProfileScreen({ navigation }) {
   const createdDate = profile?.createdAt?.toDate ? profile.createdAt.toDate() : null;
   const formattedDate = createdDate ? createdDate.toLocaleDateString('sk-SK', { month: 'long', year: 'numeric' }) : 'dakedy urcite';
 
-  const handleLogout = async () => {
+  const handleLogout = async ({ navigation }) => {
     try {
       await signOut(FIREBASE_AUTH);
     } catch (e) {

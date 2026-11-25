@@ -1,0 +1,992 @@
+[
+    {
+        "id_lekcie": 1,
+        "id_kurzu": 1,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jadro bunky?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka miroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 2,
+        "id_kurzu": 1,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi bunka bunke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka bunkovicna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka bunkovicnostna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je dihydrat monoxidu?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 3,
+        "id_kurzu": 1,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jozko marienke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jozkovi?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "jozef?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je co?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 1,
+        "id_kurzu": 2,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jadro bunky?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka miroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 2,
+        "id_kurzu": 2,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi bunka bunke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka bunkovicna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka bunkovicnostna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je dihydrat monoxidu?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 3,
+        "id_kurzu": 2,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jozko marienke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jozkovi?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "jozef?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je co?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 1,
+        "id_kurzu": 3,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jadro bunky?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka miroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "Co robi bunka jaroslava?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 2,
+        "id_kurzu": 3,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi bunka bunke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka bunkovicna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "Co robi bunka bunkovicnostna?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je dihydrat monoxidu?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id_lekcie": 3,
+        "id_kurzu": 3,
+        "otazky": [
+            {
+                "id_otazka": 1,
+                "otazka": "Co robi jozko marienke?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 2,
+                "otazka": "Co robi bunka jozkovi?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            },
+            {
+                "id_otazka": 3,
+                "otazka": "jozef?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": true
+                    }
+                ]
+            },
+            {
+                "id_otazka": 4,
+                "otazka": "co je co?",
+                "odpovede": [
+                    {
+                        "id_odpoved": 1,
+                        "odpoved": "A",
+                        "spravna": true
+                    },
+                    {
+                        "id_odpoved": 2,
+                        "odpoved": "B",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 3,
+                        "odpoved": "C",
+                        "spravna": false
+                    },
+                    {
+                        "id_odpoved": 4,
+                        "odpoved": "D",
+                        "spravna": false
+                    }
+                ]
+            }
+        ]
+    }
+]
