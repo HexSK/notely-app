@@ -31,11 +31,8 @@ export default function App() {
   const [user, setUser] = useState(null);
 
   useEffect(() => {
-    onAuthStateChanged(FIREBASE_AUTH, (user) => {
-      console.log('user', user);
-      setUser(user);
-    });
-  })
+    return onAuthStateChanged(FIREBASE_AUTH, setUser);
+  }, []);
   return (
     <NavigationContainer>
       <Stack.Navigator

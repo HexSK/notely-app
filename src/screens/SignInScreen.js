@@ -12,14 +12,13 @@ function SignInScreen({ navigation }) {
 
   const signIn = async () => {
     setLoading(true);
+
     try {
-      const response = await signInWithEmailAndPassword(auth, email, password);
-      console.log(response);
+      await signInWithEmailAndPassword(auth, email.trim(), password);
     } catch (error) {
-      console.log(error);
+      console.error('Sign in error:', error.code, error.message);
     } finally {
       setLoading(false);
-      navigation.navigate('MainTabs');
     }
   }
 
@@ -58,7 +57,7 @@ function SignInScreen({ navigation }) {
       </View>
 
       { loading ? <ActivityIndicator size="large" color="#3873ff" /> : 
-        <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); signIn()}}>
+        <Pressable style={styles.loginBtn} onPress={() => {console.log("prihlasenie"); signIn({ navigation })}}>
           <Text style={styles.loginBtnText}>Prihlásiť</Text>
         </Pressable>
       }
