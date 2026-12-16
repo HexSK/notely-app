@@ -4,6 +4,7 @@ import {useEffect, useState} from 'react';
 import { onAuthStateChanged, signOut } from 'firebase/auth';
 import {doc, getDoc} from 'firebase/firestore';
 import { FIREBASE_AUTH, FIREBASE_DB } from '../utils/firebase';
+import { Ionicons } from '@expo/vector-icons';
 
 function getInitials(nameOrEmail = '') {
   const clean = nameOrEmail.trim();
@@ -80,11 +81,13 @@ export default function ProfileScreen({ navigation }) {
           contentContainerStyle={styles.content}
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.brand}>
-            <Text style={styles.brandIcon}>▣</Text>
-            <Text style={styles.brandName}>Notely</Text>
-            <Text style={styles.brandSparkle}>✦</Text>
-          </View>
+           <View style={styles.brand}>
+                        <View style={styles.brandIcon}>
+                            <Ionicons name="book-outline" size={21} color="#4F6BFF" />
+                            <Text style={styles.brandSparkle}>✦</Text>
+                        </View>
+                        <Text style={styles.brandName}>Notely</Text>
+                    </View>
 
           <View style={styles.profile}>
             <View style={styles.avatar}>
@@ -168,31 +171,26 @@ const styles = StyleSheet.create({
     paddingBottom: 22,
   },
   brand: {
-    height: 42,
-    flexDirection: 'row',
-    alignItems: 'center',
-    alignSelf: 'flex-start',
-    marginBottom: 12,
-  },
-  brandIcon: {
-    color: '#4F6BFF',
-    fontSize: 21,
-    fontWeight: '700',
-    marginRight: 5,
-  },
-  brandName: {
-    color: '#4F6BFF',
-    fontSize: 18,
-    fontWeight: '700',
-    letterSpacing: -0.5,
-  },
-  brandSparkle: {
-    color: '#FFB800',
-    fontSize: 12,
-    fontWeight: '700',
-    alignSelf: 'flex-start',
-    marginTop: 1,
-  },
+        flexDirection: 'row',
+        alignItems: 'center',
+    },
+    brandIcon: {
+        position: 'relative',
+        marginRight: 6,
+    },
+    brandSparkle: {
+        position: 'absolute',
+        top: -7,
+        right: -4,
+        color: '#FFB800',
+        fontSize: 11,
+    },
+    brandName: {
+        color: '#4F6BFF',
+        fontSize: 19,
+        fontWeight: '700',
+        letterSpacing: -0.5,
+    },
   profile: {
     alignItems: 'center',
     marginBottom: 20,
