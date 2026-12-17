@@ -7,7 +7,11 @@ import {
     Text,
     View,
 } from 'react-native';
+import { useEffect, useState } from 'react';
+import { onAuthStateChanged } from 'firebase/auth';
 import courses from '../sample_data/courses.json';
+import { getUserProfile } from '../services/userService';
+import { FIREBASE_AUTH } from '../utils/firebase';
 
 const courseProgress = [
     { completed: 8, total: 12, color: '#4F6BFF', icon: 'DNA', iconColor: '#4F6BFF', iconBackground: '#EEF1FF' },
@@ -46,6 +50,37 @@ function CourseCard({ course, progress, onPress }) {
 }
 
 export default function CoursesScreen() {
+    const [displayName, setDisplayName] = useState('Student');
+
+    useEffect(() => {
+        let isMounted = true;
+
+        const unsubscribe = onAuthStateChanged(FIREBASE_AUTH, async (user) => {
+            if (!user) {
+                if (isMounted) setDisplayName('Student');
+                return;
+            }
+
+            const fallbackName = user.displayName || user.email?.split('@')[0] || 'Student';
+
+            if (isMounted) setDisplayName(fallbackName);
+
+            try {
+                const profile = await getUserProfile(user.uid);
+                if (isMounted && profile?.displayName) {
+                    setDisplayName(profile.displayName);
+                }
+            } catch (error) {
+                console.error('Failed to load user profile: ', error);
+            }
+        });
+
+        return () => {
+            isMounted = false;
+            unsubscribe();
+        };
+    }, []);
+
     return (
         <SafeAreaView style={styles.safeArea}>
             <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
@@ -72,7 +107,7 @@ export default function CoursesScreen() {
                 <View style={styles.greeting}>
                     <View>
                         <Text style={styles.greetingSubtitle}>Dobré popoludnie,</Text>
-                        <Text style={styles.greetingName}>Martin</Text>
+                        <Text style={styles.greetingName}>{displayName}</Text>
                     </View>
                     <View style={styles.greetingFire}>
                         <Ionicons name="flame" size={28} color="#F59E00" />
